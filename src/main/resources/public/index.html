@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>NetworkTools</title>
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+
+  <link rel="preconnect" href="https://ipwho.is" crossorigin>
+  <link rel="dns-prefetch" href="https://ipwho.is">
+  <link rel="preconnect" href="https://dns.google" crossorigin>
+  <link rel="dns-prefetch" href="https://dns.google">
+
+  <link rel="stylesheet" href="styles/base.css" />
+  <link rel="stylesheet" href="styles/header.css" />
+  <link rel="stylesheet" href="styles/card.css" />
+
+  <link rel="stylesheet" href="styles/components/publicIpCard.css" />
+  <link rel="stylesheet" href="styles/components/connectionCard.css" />
+  <link rel="stylesheet" href="styles/components/locationCard.css" />
+  <link rel="stylesheet" href="styles/components/dnsCard.css" />
+  <link rel="stylesheet" href="styles/components/webrtcCard.css" />
+</head>
+
+<body class="appRoot themeLight">
+  <header class="appHeader">
+    <div class="appHeaderLeft">
+      <a class="appHeaderBrand" href="https://meteiscoding.com" target="_blank" rel="noopener">
+        <img class="appHeaderFavicon" src="assets/favicon.svg" alt="MeteIsCoding" />
+        <span class="appHeaderTitle">NetworkTools</span>
+      </a>
+    </div>
+
+    <div class="appHeaderRight">
+      <button id="themeToggleBtn" class="themeToggleBtn" type="button" aria-label="Changer le thème">
+        <span class="themeToggleIcon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" focusable="false">
+            <!-- yes I literally copy pasted the path from https://fonts.google.com/icons?selected=Material+Symbols+Outlined:dark_mode:FILL@0;wght@400;GRAD@0;opsz@2-->
+            <path
+              d="M12.7 2.1c-4.2.6-7.5 4.2-7.5 8.6 0 4.8 3.9 8.7 8.7 8.7 3.4 0 6.4-2 7.8-5.1.2-.5-.3-1-.8-.8-3.9 1.1-7.8-1.2-8.8-5.1-.4-1.7-.2-3.4.5-4.9.2-.6-.2-1.2-.9-1.1z" />
+          </svg>
+        </span>
+        <span class="themeToggleText">Thème</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="appMain">
+    <section id="cardsGrid" class="cardsGrid" aria-label="Outils réseau">
+    </section>
+  </main>
+
+  <script src="app.js" defer></script>
+
+  <script>
+    (function () {
+      function startIfReady() {
+        if (typeof window.main === "function") {
+          window.main();
+        }
+      }
+      if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", startIfReady);
+      } else {
+        startIfReady();
+      }
+    })();
+  </script>
+</body>
+
+</html>

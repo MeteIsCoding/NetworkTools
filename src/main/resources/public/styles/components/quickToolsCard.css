@@ -1,0 +1,4 @@
+.quickToolsCardRoot .quickToolsCardBody .fieldTextarea {
+  min-height: 140px;
+  resize: vertical;
+}

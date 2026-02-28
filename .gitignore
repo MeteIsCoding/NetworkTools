@@ -1,0 +1,16 @@
+/target/
+**/target/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml
+*.log
+*.tmp
+*.swp
+/.mvn/
+/mvnw
+/mvnw.cmd
+
+
+

@@ -1,0 +1,12 @@
+.dnsCardRoot .dnsCardBody .dnsFormRow {
+  display: grid;
+  grid-template-columns: 1fr 120px 110px;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+@media (max-width: 640px) {
+  .dnsCardRoot .dnsCardBody .dnsFormRow {
+    grid-template-columns: 1fr;
+  }
+}
